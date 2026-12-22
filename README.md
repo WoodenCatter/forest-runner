@@ -24,8 +24,6 @@
 | ![小镇](docs/images/town.png) | ![雪山](docs/images/snow.png) |
 | **岩浆湖** | **星空** |
 | ![岩岛飞渡](docs/images/lava-islands.png) | ![星空](docs/images/stars.png) |
-| **浴火重生** | **森林路线选择** |
-| ![浴火重生](docs/images/rebirth.png) | ![森林分叉](docs/images/fork.png) |
 | **主菜单** | **宠物商店** |
 | ![主菜单](docs/images/home.png) | ![宠物预览](docs/images/pet-shop.png) |
 
