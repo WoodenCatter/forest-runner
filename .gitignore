@@ -1,0 +1,33 @@
+# Godot editor and generated imports
+/.godot/
+/.import/
+/.mono/
+/android/
+/export_credentials.cfg
+
+# Export and build outputs
+/build/
+/dist/
+/exports/
+*.pck
+*.apk
+*.aab
+*.exe
+*.ipa
+
+# Local game state, diagnostics and credentials
+*.save
+*.save.*
+*.log
+*.tmp
+*.keystore
+*.jks
+.env
+.env.*
+
+# Editors and OS files
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
